@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gurukul Anandmath</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        
+        nav {
+            background-color: #34495e;
+            padding: 0.5rem 0;
+            text-align: center;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            margin: 0 0.5rem;
+            display: inline-block;
+            transition: background 0.3s;
+        }
+        
+        nav a:hover {
+            background-color: #2c3e50;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 2rem;
+            min-height: 400px;
+        }
+        
+        .page {
+            display: none;
+        }
+        
+        .page.active {
+            display: block;
+        }
+        
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>GurukulAnandmath PreSchool</h1>
+    </header>
+    
+    <nav>
+        <a href="#" onclick="showPage('home')">Home</a>
+        <a href="#" onclick="showPage('about')">About Us</a>
+        <a href="#" onclick="showPage('contact')">Contact Us</a>
+        <a href="#" onclick="showPage('reach')">How to Reach Us</a>
+        <a href="#" onclick="showPage('admission')">Admission Open</a>
+    </nav>
+    
+    <div class="container">
+        <!-- Home Page -->
+        <div id="home" class="page active">
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to the <span class="highlight">Future</span></h1>
+            <p>We build digital experiences that are seamless, modern, and designed with purpose. Explore our world and see what we can create together.</p>
+            <div class="cta-group">
+                <a href="#about" class="btn primary">Get Started</a>
+                <a href="#contact" class="btn secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">
+            <h3>Innovation</h3>
+            <p>Pushing the boundaries of what is possible with modern tech.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Design</h3>
+            <p>Clean, minimalist aesthetics paired with intuitive UX.</p>
+        </div>
+        <div class="feature-card">
+            <h3>Growth</h3>
+            <p>Scaling your ideas from concept to reality.</p>
+        </div>
+    </section>
+</div>
+        
+        <!-- About Us Page -->
+       <div id="about" class="page">
+    <section class="about-hero">
+        <div class="about-container">
+            <div class="about-text">
+                <span class="subheading">Who We Are</span>
+                <h2>Dedicated to <span class="highlight">Excellence</span> & Innovation</h2>
+                <p>We aren't just an organization; we are a community-driven powerhouse. Our mission is to bridge the gap between potential and reality by providing world-class services and education to everyone we reach.</p>
+                
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <strong>10k+</strong>
+                        <span>Students</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>15+</strong>
+                        <span>Years Exp.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-visual">
+                <div class="image-placeholder">
+                    <span>Our Story</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="values-section">
+        <div class="value-card">
+            <div class="icon">🚀</div>
+            <h3>Our Mission</h3>
+            <p>To empower our community through high-quality educational resources and innovative service solutions.</p>
+        </div>
+        <div class="value-card">
+            <div class="icon">💡</div>
+            <h3>Our Vision</h3>
+            <p>To be the leading global standard for excellence in community-driven organizational growth.</p>
+        </div>
+    </section>
+</div>
+        
+        
+        <div id="contact" class="page">
+    <div class="contact-wrapper">
+        <div class="contact-info">
+            <span class="subheading">Connect</span>
+            <h2>Let’s Start a <span class="highlight">Conversation</span></h2>
+            <p>Have a question or just want to say hi? We’d love to hear from you. Reach out through any of these channels.</p>
+            
+            <div class="info-list">
+                <div class="info-item">
+                    <div class="icon">📧</div>
+                    <div>
+                        <strong>Email Us</strong>
+                        <p>info@example.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="icon">📞</div>
+                    <div>
+                        <strong>Call Us</strong>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="icon">📍</div>
+                    <div>
+                        <strong>Visit Us</strong>
+                        <p>123 Main Street, City, State 12345</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form-container">
+            <form class="modern-form">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="5" placeholder="How can we help?"></textarea>
+                </div>
+                <button type="submit" class="btn primary full-width">Send Message</button>
+            </form>
+        </div>
+    </div>
+</div>
+        
+       <div id="reach" class="page">
+    <div class="reach-header">
+        <span class="subheading">Directions</span>
+        <h2>Getting <span class="highlight">Here</span></h2>
+        <p>Whether you're arriving by land or air, we've made finding us as simple as possible.</p>
+    </div>
+
+    <div class="transport-grid">
+        <div class="transport-card">
+            <div class="transport-icon">🚗</div>
+            <h3>By Car</h3>
+            <p>Take the <strong>Main Highway (I-95)</strong> and use <strong>Exit 42</strong> for Main Street. We offer free on-site parking for all visitors.</p>
+            <a href="#" class="inline-link">Open in Google Maps →</a>
+        </div>
+
+        <div class="transport-card">
+            <div class="transport-icon">🚌</div>
+            <h3>Public Transit</h3>
+            <p><strong>Bus Line 5</strong> stops directly at the corner of Main and 2nd. The station is a short 2-minute walk from our front door.</p>
+            <a href="#" class="inline-link">View Bus Schedule →</a>
+        </div>
+
+        <div class="transport-card">
+            <div class="transport-icon">✈️</div>
+            <h3>By Air</h3>
+            <p>The <strong>City International Airport (ABC)</strong> is just 30 minutes away. Rideshare and shuttle services are available 24/7.</p>
+            <a href="#" class="inline-link">Airport Guide →</a>
+        </div>
+    </div>
+
+    <div class="map-container">
+        <div class="map-overlay">
+            <span>Interactive Map Loading...</span>
+        </div>
+    </div>
+</div>
+        
+       <div id="admission" class="page">
+    <div class="admission-container">
+        <div class="admission-info">
+            <div class="status-badge">Now Enrolling for 2026</div>
+            <h2>Start Your <span class="highlight">Journey</span> With Us</h2>
+            <p>Join a community dedicated to excellence. Our admissions process is designed to find the next generation of innovators and leaders.</p>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="date">Dec 31, 2026</span>
+                    <strong>Application Deadline</strong>
+                </div>
+                <div class="timeline-item">
+                    <span class="date">Jan 15, 2027</span>
+                    <strong>Notification Date</strong>
+                </div>
+            </div>
+
+            <div class="help-box">
+                <p>Need help with your application?</p>
+                <a href="mailto:admissions@example.com">Contact Admissions Office</a>
+            </div>
+        </div>
+
+        <div class="enquiry-card">
+            <h3>Enquire Now</h3>
+            <p>Fill out the form below and our team will get back to you within 24 hours.</p>
+            
+            <form id="enquiryForm" class="modern-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" placeholder="Jane" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" placeholder="Doe" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="jane@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Course of Interest</label>
+                    <select>
+                        <option>Select a Program</option>
+                        <option>Computer Science</option>
+                        <option>Business Management</option>
+                        <option>Digital Arts</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Additional Questions</label>
+                    <textarea rows="3" placeholder="Tell us more..."></textarea>
+                </div>
+
+                <button type="submit" class="btn primary full-width">Submit Enquiry</button>
+            </form>
+        </div>
+    </div>
+</div>
+    
+    <footer>
+        <p>&copy; 2025 Gurukul Anandmath. All rights reserved.</p>
+    </footer>
+    
+    <script>
+        function showPage(pageId) {
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => page.classList.remove('active'));
+            document.getElementById(pageId).classList.add('active');
+        }
+    </script>
+</body>
+</html>
